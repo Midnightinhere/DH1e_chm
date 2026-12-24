@@ -1,0 +1,1841 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>牧师</title>
+<meta name="GENERATOR" content="WinCHM">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<style>
+html,body { 
+	/* Default Font */
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11pt;
+}
+</style>
+
+</head>
+
+<body>
+<H2 align=center><FONT color=#800000>牧师 Cleric</FONT></H2>
+<P align=center><EM>“以诸圣人和掌印者本人之名！你再不走，我就用这把锤子砸烂你的脑袋！”</EM></P>
+<P align=right>——布道士西隆·康斯坦丁（Silon Constantine），芬克斯世界</P>
+<P><STRONG>国教，又称帝国教会，负责满足帝国的宗教需求</STRONG>。它完全独立于泰拉庭之外，关心的是照料人类的精神需求，而非维持一个横跨银河的帝国。尽管如此，国教教会仍是一个庞大而强势的机构，拥有数百万神职人员，数十万个教区遍布帝国疆域的遥远角落。过去，这曾导致国教教会滥用权力，甚至爆发全面内战，叛教时代便是一例。然而，国教依然屹立至今，以对帝皇的迷信与教条引导人类前行。</P>
+<P>站在这座庞大教会最前线的，是牧师、布道士、告解士和传教使者。枢机主教与大祭司在古老泰拉和奥菲利亚四号的宏伟大教堂里那些古老走廊间奔走，这两处是国教教会的精神家园；牧师及其他神职人员则不同，他们生活、工作在民众之中。他们在这里布道、传播信仰、牧养人类，因为一旦疏忽职守，混沌便会乘虚而入。</P>
+<P>牧师性情火热，总是身先士卒。他们富有魅力，是了不起的演说家，能以演说煽动和鼓舞平民百姓，让人们对帝皇及其钦定的仆从心怀忠诚、敬意与敬畏。帝国曾多次在邪恶异形入侵的危急关头，或在铲除根深蒂固的混沌邪教时，借助这样的人唤起民众行动起来。</P>
+<P>牧师多才多艺：善于雄辩，能在战斗中独当一面，也富有智慧。然而，技能面如此之广，意味着他们很少专精于某一方面。不过，国教中也有人在别人早已转向新课题后，依然在同一条道路上走下去。于是便出现了形形色色的神职人员：有疑神疑鬼的狂信者，觉得异端无处不在，煽动整颗行星的民众把无辜者送上火刑柱；也有人钻研古老学识，花费数年时间待在积满灰尘的巨大地下墓穴中，研读陈旧的卷轴，考证仪式典礼中毫无意义的繁文缛节。</P>
+<P>尽管历代教宗多次试图统一，国教内部仍形成了许多观念各异的派别。虽然所有派别都以崇拜人间之主为共同主题，但在如何践行这一信仰的细节上，分歧和矛盾层出不穷。多年来，国教教会因此衍生出众多不同的修会。大多数牧师都隶属于某个修会，这深刻影响着他们履行职责与向大众布道的方式。尽管从未公开承认，但有传言称，这些修会偶尔会相互开战，只是公开流血的情况十分罕见。</P>
+<P>审判官发现牧师是很有用的侍僧，因为他们与当地民众打交道、影响民众的能力已多次证明颇有价值。从牧师的角度来看，他们放弃国教职责、成为审判庭特工的理由可能多种多样。有些人视之为一种赎罪；有些人对审判官满怀敬畏，不假思索地追随这些帝皇最尊贵的仆从；更狂热的人则将为审判官效力视为与异端近身作战的途径，荡涤银河中邪恶异类的机会实在不容错过。</P>
+<H3><A name=s172></A><FONT color=#800000>牧师等级 Cleric Ranks</FONT></H3>
+<P align=center><IMG border=0 src="../images/ch02_05.jpg" width=413 height=493></P>
+<H5 style="FONT-SIZE: 11pt"><A name=s173></A><FONT color=#800000>表 2-5：牧师属性进阶 Cleric Characteristic Advances</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="20.0%"><COL width="20.0%"><COL width="20.0%"><COL width="20.0%"><COL width="20.0%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>属性</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>入门</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>熟练</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>资深</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>精通</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>近战技巧</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+    <TD align=center>1,000</TD>
+  </TR>
+  <TR>
+    <TD align=center>远程技巧</TD>
+    <TD align=center>100</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+  </TR>
+  <TR>
+    <TD align=center>力量</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+    <TD align=center>1,000</TD>
+  </TR>
+  <TR>
+    <TD align=center>坚韧</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+    <TD align=center>1,000</TD>
+  </TR>
+  <TR>
+    <TD align=center>敏捷</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+    <TD align=center>1,000</TD>
+  </TR>
+  <TR>
+    <TD align=center>智力</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+    <TD align=center>1,000</TD>
+  </TR>
+  <TR>
+    <TD align=center>感知</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+    <TD align=center>1,000</TD>
+  </TR>
+  <TR>
+    <TD align=center>意志</TD>
+    <TD align=center>100</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+  </TR>
+  <TR>
+    <TD align=center>交际</TD>
+    <TD align=center>100</TD>
+    <TD align=center>250</TD>
+    <TD align=center>500</TD>
+    <TD align=center>750</TD>
+  </TR>
+</TABLE>
+<H3><A name=s174></A><FONT color=#800000>初学生进阶 Novice Advances</FONT></H3>
+<P align=center><EM>“你以为圣斯拉图斯被自己的炸药轰飞时抱怨过吗？没有！一个字都没有！这就叫虔诚。好了，干你的活去，你这忘恩负义的小东西。”</EM></P>
+<P>初学生以身心侍奉国教教会，以帝国诸圣为榜样，激励自己成就伟业，还要侍奉国教教会中地位比自己高的人（这样的人可着实不少）。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>警觉</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（国教教会）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>驾驶（地面载具）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>搜集情报</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>航行（民用飞行器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>游泳</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手艺（烹饪）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手艺（抄写）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>基础武器训练（原始武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（激光武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（原始武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（实弹武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>抵抗（寒冷）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>抵抗（炎热）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格&Dagger;</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>表演（演唱）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>投掷武器训练（原始武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（国教仪典）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>—</FONT></EM></TD>
+  </TR>
+  <TR>
+    <TD align=center>阅读</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>—</FONT></EM></TD>
+  </TR>
+  <TR>
+    <TD align=center>手艺（服侍）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>—</FONT></EM></TD>
+  </TR>
+  <TR>
+    <TD align=center>近战武器训练（原始武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>—</FONT></EM></TD>
+  </TR>
+</TABLE>
+<P><EM>&Dagger;你可以在此等级购买该天赋至多三次。</EM></P>
+<H3><A name=s175></A><FONT color=#800000>新进者进阶 Initiate Advances</FONT></H3>
+<P align=center><EM>“只要意志足够坚定，即便是卑微的新进者也能成为殉道者。”</EM></P>
+<P>新进者受到教导，要用不止于言语的方式捍卫帝皇教派，将帝皇的圣光带给无知与顽劣之人。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>议价</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>攀爬</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（国教教会）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>常识（国教教会）</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（帝国）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>欺诈</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>阅读+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>阅读</TD>
+  </TR>
+  <TR>
+    <TD align=center>表演（演唱）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>表演（演唱）</TD>
+  </TR>
+  <TR>
+    <TD align=center>游泳+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>游泳</TD>
+  </TR>
+  <TR>
+    <TD align=center>基础武器训练（激光武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>基础武器训练（实弹武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>命硬</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WP 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>苦修者</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>宿敌（变种人）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（国教教会）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格&dagger;</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>暗号（侍僧）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>表演（器乐）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>快速装填</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>敏锐感官（听觉）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+</TABLE>
+<P><EM>&dagger;你可以在此等级购买该天赋至多两次。</EM></P>
+<H3><A name=s176></A><FONT color=#800000>司祭进阶 Priest Advances</FONT></H3>
+<P align=center><EM>“帝皇的牙啊！你们这帮蠢货连异端和长毛的格洛克斯兽都分不清！”</EM></P>
+<P>司祭进一步了解那些企图毁坏帝皇功业的事物，以及反过来消灭这些敌人的方法。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>警觉+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>警觉</TD>
+  </TR>
+  <TR>
+    <TD align=center>扯淡</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>悦服</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（国教仪典）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>常识（国教仪典）</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（帝国）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>常识（帝国）</TD>
+  </TR>
+  <TR>
+    <TD align=center>闪避</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>驾驶（地面载具）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>驾驶（地面载具）</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（异端）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>搜集情报+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>搜集情报</TD>
+  </TR>
+  <TR>
+    <TD align=center>表演（器乐）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>表演（器乐）</TD>
+  </TR>
+  <TR>
+    <TD align=center>表演（演唱）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>表演（演唱）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（国教仪典）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（传说）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>察言观色</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（国教教会）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>游泳+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>游泳+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>武器卸除</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Ag 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>宿敌（罪犯）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（工人）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>飞跑</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>技术应用</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>棘手目标</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Ag 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>敏锐感官（视觉）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>即时备战</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>近战武器训练（震击武器）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（侍僧）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>—</FONT></EM></TD>
+  </TR>
+</TABLE>
+<H3><A name=s177></A><FONT color=#800000>布道士进阶 Preacher Advances</FONT></H3>
+<P align=center><EM>“你心中怀有帝皇的真理！永远别忘了，我们是对的，他们是错的！”</EM></P>
+<P>布道士学习统领众人、鼓舞和引导人类，让国教的教诲深入人心，必要时就用开膛锯的锯齿来灌输。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>议价+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>议价</TD>
+  </TR>
+  <TR>
+    <TD align=center>扯淡+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>扯淡</TD>
+  </TR>
+  <TR>
+    <TD align=center>狂饮</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>指挥</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（国教仪典）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>常识（国教仪典）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>欺诈+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>欺诈</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（邪教）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>航行（民用飞行器）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>航行（民用飞行器）</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（传说）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（传说）</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（神秘学）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>听说语言（高哥特语）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>颓废者</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>T 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>基础武器训练（爆弹武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>基础武器训练（火焰武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>基础武器训练（榴弹武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>剑术大师</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WS 30，近战武器训练（任意）</TD>
+  </TR>
+  <TR>
+    <TD align=center>宿敌（异形，任选一种）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>演说大师</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>近战武器训练（链锯武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（中产阶级）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>信仰坚定</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格&dagger;</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（爆弹武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（火焰武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>天赋异禀（赌博）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>赌博</TD>
+  </TR>
+  <TR>
+    <TD align=center>伪装</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>赌博</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>表演（说书）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>—</FONT></EM></TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（侍僧）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>密语（侍僧）</FONT></EM></TD>
+  </TR>
+</TABLE>
+<P><EM>&dagger;你可以在此等级购买该天赋至多两次。</EM></P>
+<H3><A name=s178></A><FONT color=#800000>牧师进阶 Cleric Advances</FONT></H3>
+<P align=center><EM>“帝皇以祂的智慧指引我们。在宇宙的黑暗中，我们不过是朝着祂的光芒摸索前行的盲人。”</EM></P>
+<P>牧师穿行于曲折的权力走廊，学习国教的智慧，以成为更好的领袖。无论是在战场、学府还是国教的领地，牧师都能鼓舞人心。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>悦服+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>悦服</TD>
+  </TR>
+  <TR>
+    <TD align=center>指挥+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>指挥</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（国教教会）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>常识（国教教会）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>驾驶（地面载具）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>驾驶（地面载具）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（异端）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>禁忌知识（异端）</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（灵能者）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>搜集情报+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>搜集情报+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>审讯</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（哲学）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（国教教会）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>密语（国教教会）</TD>
+  </TR>
+  <TR>
+    <TD align=center>气势威严</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>宿敌（灵能者）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>军纪严明</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WP 30，指挥</TD>
+  </TR>
+  <TR>
+    <TD align=center>铁头</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>T 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>悍不畏死</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>皮糙肉厚</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>T 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>重型武器训练（火焰武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>重型武器训练（实弹武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>导航（地面）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>察言观色+10</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>察言观色</TD>
+  </TR>
+  <TR>
+    <TD align=center>技术应用+10</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>技术应用</TD>
+  </TR>
+  <TR>
+    <TD align=center>猛力打击</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>S 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>双武器攻击（近战）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WS 35，Ag 35</TD>
+  </TR>
+  <TR>
+    <TD align=center>天赋异禀（医疗）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>医疗</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>医疗</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（底层社会）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>迅捷攻击</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WS 35</TD>
+  </TR>
+</TABLE>
+<H3><A name=s179></A><FONT color=#800000>告解士进阶 Confessor Advances</FONT></H3>
+<P align=center><EM>“我们不得不把一大半人扔进火里，但基里诺夫神父最后还是拿到了供词。”</EM></P>
+<P>告解士留意同胞身上的软弱、异端与疑虑。许多人执起教义之锤与虔诚之刃，以示自己对人类及其主宰帝皇的忠诚。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>警觉+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>警觉+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>议价+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>议价+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（帝国）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>常识（帝国）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>阅读+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>阅读+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>逻辑</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>航行（民用飞行器）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>航行（民用飞行器）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（国教仪典）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（国教仪典）</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（传说）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（传说）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（帝国战术）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>鲤鱼打挺</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Ag 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（内政部）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>快速反应</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Ag 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>抵抗（失心）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>顽强意志</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WP 30，抵抗（灵能）</TD>
+  </TR>
+  <TR>
+    <TD align=center>暗号（侍僧）+10</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>暗号（侍僧）</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（内政部）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>读唇</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>导航（地面）+10</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>导航（地面）</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（行政）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>搜索</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>潜行</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>技术应用+20</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>技术应用+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>近战武器训练（动力武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>稳健一击</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WS 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>击昏</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>天赋异禀（搜索）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>搜索</TD>
+  </TR>
+  <TR>
+    <TD align=center>完整回忆</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Int 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>双武器攻击（远程）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>BS 35，Ag 35</TD>
+  </TR>
+  <TR>
+    <TD align=center>抵抗（灵能）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+</TABLE>
+<H3><A name=s180></A><FONT color=#800000>驱魔师进阶 Exorcist Advances</FONT></H3>
+<P align=center><EM>“宁使肉身洁然而死，毋令灵魂腐染而存。”</EM></P>
+<P>驱魔师研习禁忌、腐化与恶魔之事，以便更好地摧毁那些危害帝国的存在。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>闪避+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>闪避</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（灵能者）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>禁忌知识（灵能者）</TD>
+  </TR>
+  <TR>
+    <TD align=center>审讯+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>审讯</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（国教仪典）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（国教仪典）</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（神秘学）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（神秘学）</TD>
+  </TR>
+  <TR>
+    <TD align=center>听说语言（高哥特语）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>听说语言（高哥特语）</TD>
+  </TR>
+  <TR>
+    <TD align=center>净化之火</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>基础武器训练（火焰武器）</TD>
+  </TR>
+  <TR>
+    <TD align=center>宿敌（恶魔）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>近战武器训练（动力武器）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>祷言代理器</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>抵抗（灵能）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（恶魔学）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（变种人）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>恐吓</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>基础武器训练（等离子武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（等离子武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>抵抗（恐惧）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（战争）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>重型武器训练（榴弹武器）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>重型武器训练（原始武器）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+</TABLE>
+<H3><A name=s181></A><FONT color=#800000>主教进阶 Bishop Advances</FONT></H3>
+<P align=center><EM>“谨奉神皇圣训，汝死必不徒然。”</EM></P>
+<P>主教是睿智而富有魅力的领袖，是国教的顾问与捍卫者。与内政部的紧密联系为主教、进而为国教教会带来知识与权力。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>扯淡+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>扯淡+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>狂饮+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>狂饮</TD>
+  </TR>
+  <TR>
+    <TD align=center>悦服+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>悦服+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>指挥+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>指挥+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>欺诈+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>欺诈+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>审讯+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>审讯</TD>
+  </TR>
+  <TR>
+    <TD align=center>逻辑+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>逻辑</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（行政）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（行政）</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（帝国战术）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（帝国战术）</TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（国教教会）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>密语（国教教会）+20</TD>
+  </TR>
+  <TR>
+    <TD align=center>听说语言（高哥特语）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>听说语言（高哥特语）</TD>
+  </TR>
+  <TR>
+    <TD align=center>轻度睡眠</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Per 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（法务部）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（贵族）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>抵抗（毒素）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>入侵</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>准确射击</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>BS 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（等离子武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>精确射击</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>BS 40，准确射击</TD>
+  </TR>
+  <TR>
+    <TD align=center>躲藏</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（变种人）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>巧手</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（内政部）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>双巧手</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Ag 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>铜墙铁壁</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Ag 35</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>有口皆碑（国教教会）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>Fel 50，平等待遇（国教教会）</FONT></EM></TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（审判庭）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>Fel 30</FONT></EM></TD>
+  </TR>
+</TABLE>
+<H3><A name=s182></A><FONT color=#800000>狂信者进阶 Zealot Advances</FONT></H3>
+<P align=center><EM>“疑虑是必须从血肉中割除的软弱。”</EM></P>
+<P>狂信者已深刻吸取过去的惨痛教训，深知唯有最深沉的狂热，才能抵挡混沌腐化的魔爪。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（传说）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（传说）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（神秘学）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（神秘学）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（帝国战术）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>无所畏惧</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>宿敌（邪教，任选一种）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（军人）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>顽强意志</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WP 30，抵抗（灵能）</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（亚空间）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>恐吓+10</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>恐吓</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（变种人）+10</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>禁忌知识（变种人）</TD>
+  </TR>
+  <TR>
+    <TD align=center>基础武器训练（热熔武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>狂热信仰</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>天赋异禀（化学应用）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>化学应用</TD>
+  </TR>
+  <TR>
+    <TD align=center>化学应用</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>暗号（战场）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>战斗狂怒</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>狂暴</TD>
+  </TR>
+  <TR>
+    <TD align=center>稳健肌肉</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>S 45</TD>
+  </TR>
+  <TR>
+    <TD align=center>致命射击</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>BS 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>狂暴</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>闪电攻击</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>迅捷攻击</TD>
+  </TR>
+  <TR>
+    <TD align=center>有口皆碑（国教教会）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>Fel 50，平等待遇（国教教会）</FONT></EM></TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（审判庭）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center><EM><FONT color=#F1A2AB>Fel 30</FONT></EM></TD>
+  </TR>
+</TABLE>
+<H3><A name=s183></A><FONT color=#800000>圣师进阶 Hierophant Advances</FONT></H3>
+<P align=center><EM>“这当然是国教的事务。为什么？当然是因为它事关帝国……”</EM></P>
+<P>圣师在总督与国王耳边低语，就精神、政治与邪恶之事出谋划策。圣师睿智而致命，他们研究人类最大的敌人，以找出如何让自己所辅佐国家的大军将其碾碎。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>狂饮+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>狂饮+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>常识（机械教）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>审讯+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>审讯+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>逻辑+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>逻辑+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（哲学）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（哲学）</TD>
+  </TR>
+  <TR>
+    <TD align=center>学术知识（帝国战术）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>学术知识（帝国战术）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>听说语言（高哥特语）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>听说语言（高哥特语）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>驯兽</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>格斗专家</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WS 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>致残打击</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WS 50</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（星语者）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>平等待遇（政府）</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Fel 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>读唇+10</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>读唇</TD>
+  </TR>
+  <TR>
+    <TD align=center>双枪能手</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>BS 40，双武器攻击（远程）</TD>
+  </TR>
+  <TR>
+    <TD align=center>双重射击</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>Ag 40，双武器攻击（远程）</TD>
+  </TR>
+  <TR>
+    <TD align=center>独立目标</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>BS 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（热熔武器）</TD>
+    <TD align=center>200</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>估价</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（恶魔学）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（灵能者）+10</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>禁忌知识（灵能者）</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（亚空间）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+</TABLE>
+<H3><A name=s184></A><FONT color=#800000>救赎者进阶 Redemptionist Advances</FONT></H3>
+<P align=center><EM>“焚灭异端！”</EM></P>
+<P>救赎者带头冲锋，向那些企图伤害帝皇、帝国与人类的人倾泻祷文与毁灭。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="33.3%"><COL width="15.0%"><COL width="15.3%"><COL width="36.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>进阶</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>花费</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>类型</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>先决条件</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>警觉+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>警觉+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>悦服+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>悦服+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>指挥+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>指挥+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（恶魔学）+10</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>禁忌知识（恶魔学）</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（异端）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>禁忌知识（异端）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（灵能者）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>禁忌知识（灵能者）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>审讯+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>审讯+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（国教教会）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>密语（国教教会）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>听说语言（高哥特语）+20</TD>
+    <TD align=center>100</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>听说语言（高哥特语）+10</TD>
+  </TR>
+  <TR>
+    <TD align=center>格斗专家</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>WS 30</TD>
+  </TR>
+  <TR>
+    <TD align=center>独立目标</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>BS 40</TD>
+  </TR>
+  <TR>
+    <TD align=center>出生入死</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>军纪严明</TD>
+  </TR>
+  <TR>
+    <TD align=center>憎恶祷告</TD>
+    <TD align=center>100</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>宿敌（任意）</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（亚空间）+10</TD>
+    <TD align=center>200</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>禁忌知识（亚空间）</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（审判庭）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>禁忌知识（异形）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>密语（军队）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>技能</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>手枪训练（热熔武器）</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+  <TR>
+    <TD align=center>健壮体格</TD>
+    <TD align=center>300</TD>
+    <TD align=center>天赋</TD>
+    <TD align=center>—</TD>
+  </TR>
+</TABLE>
+</body>
+</html>

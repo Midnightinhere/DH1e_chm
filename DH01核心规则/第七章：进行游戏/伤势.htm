@@ -1,0 +1,920 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>伤势</title>
+<meta name="GENERATOR" content="WinCHM">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<style>
+html,body { 
+	/* Default Font */
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11pt;
+}
+</style>
+
+</head>
+
+<body>
+<H2 align=center><FONT color=#800000>伤势 Injury</FONT></H2>
+<P align=center><EM>“宁残其身，毋腐其心。”</EM></P>
+<P align=right>——《美德辞书》（Lexiconum Moralis）</P>
+<P><STRONG>战斗的结果</STRONG>，便是角色会受到伤害。一名参战者可以承受的伤害上限等同于其承伤值。当伤害等于角色的承伤值时，他已浑身是血，勉强维持着意识。此后的打击将成为致命伤，导致永久伤残、截肢，当然还有死亡。</P>
+<H3><A name=s645></A><FONT color=#800000>虚弱 Fatigue</FONT></H3>
+<P>在《黑暗异端》中，并非所有伤害都是致命的。力竭、战斗创伤或赤手空拳的互殴，都会让角色伤痕累累，但多少还算完整。虚弱衡量的是角色在游戏过程中可以承受的非致命伤害。某些类型的攻击、擒抱、强行军以及其他使角色超出安全极限的动作，都会使角色获得虚弱。角色可以承受等同于其坚韧调整值的虚弱等级，因此坚韧调整值为 4 的角色可以承受四级虚弱。若角色承受的虚弱等级超过其坚韧调整值，他便会昏倒，失去意识 10-TB 分钟。</P>
+<P>处于虚弱状态的角色所有检定承受 -10 减值。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%; MARGIN: 8pt 0pt" borderColor=#b08d7a cellSpacing=0 cellPadding=10 border=1>
+  <TR>
+    <TD bgColor=#f9f3ee>
+<P><EM><STRONG>示例</STRONG>：德雷克强行军了好几个小时，因此承受了两级虚弱。他终于抵达了严峻希望镇，径直走进当地一家小酒馆，要了一大杯冰镇唾酿酒。他在大口喝着这杯（略显浑浊的）麦酒时，不小心惹恼了当地的黑帮分子滑头齐姆（Slippery Zim）。齐姆抡起酒瓶砸向他。德雷克只得闪避。他进行一次闪避技能检定，掷出 30。德雷克的敏捷为 34，通常这是一次成功。然而，由于德雷克处于虚弱状态，他必须掷出 24 或更低才能成功闪避（34-10=24）。德雷克太过疲惫，没能及时跳开，酒瓶结结实实地砸在了他的脑袋上。</EM></P>
+    </TD>
+  </TR>
+</TABLE>
+<H4><A name=s646></A><FONT color=#800000>移除虚弱 Removing Fatigue</FONT></H4>
+<P>若置之不理，虚弱会随时间消退。每休息一小时（期间不进行战斗、不使用灵能、不做任何费力的事情），可移除一级虚弱。连续休息八小时可移除所有虚弱等级。</P>
+<H3><A name=s647></A><FONT color=#800000>陷入眩晕 Becoming Stunned</FONT></H3>
+<P>除了承伤损失与其他类型的伤害之外，角色还可能陷入眩晕。某些灵能、致命伤或击昏天赋都可能使角色陷入眩晕。为命中处于眩晕状态的角色而进行的近战技巧与远程技巧检定视为日常难度（+20）。此外，处于眩晕状态的角色不能执行任何类型的动作，即便是闪避这样的自由行动也不行。所有与眩晕角色处于近战中的人，都不再视为与其交战。眩晕状态下角色虽然无法行动，但不视为处于无助或无意识状态。</P>
+<H3><A name=s648></A><FONT color=#800000>属性伤害 Characteristic Damage</FONT></H3>
+<P>某些灵能、毒素、疾病及其他危险会绕过你的承伤，直接对你的属性造成伤害。属性损失不能使属性降至 0 以下。除非另有说明，属性伤害绝非永久性的，损失的点数会以每小时一点的速度恢复。请记住，属性减值与属性伤害也可能影响该属性的调整值。若伤害或减值使某项属性的十位数降低，相应的调整值也会降低 1。</P>
+<P>属性降至 0 时会发生什么，请参阅以下条目。请记住，当力量、坚韧或敏捷等属性降低时，你相应的力量调整值、坚韧调整值或敏捷调整值也会降低。</P>
+<P><STRONG>近战技巧</STRONG>：你不能进行基于这项属性的检定。</P>
+<P><STRONG>远程技巧</STRONG>：你不能进行基于这项属性的检定。</P>
+<P><STRONG>力量</STRONG>：你昏倒，失去意识。</P>
+<P><STRONG>坚韧</STRONG>：你死了。</P>
+<P><STRONG>敏捷</STRONG>：你瘫痪，陷入无助状态，不能执行任何动作。</P>
+<P><STRONG>智力</STRONG>：你陷入无梦的昏迷，还可能难堪地流着口水。</P>
+<P><STRONG>感知</STRONG>：你丧失感官。在恢复之前，你的所有检定（坚韧检定除外）承受 -30 减值。</P>
+<P><STRONG>意志</STRONG>：你陷入噩梦连连的沉睡。醒来时，你获得 1 点失心点（见<STRONG>第八章：主持游戏</STRONG>中的“恐惧、惊骇与疯狂”）。</P>
+<P><STRONG>交际</STRONG>：你陷入紧张性木僵状态。你不能说话，也不能进行基于这项属性的检定。</P>
+<H4><A name=s649></A><FONT color=#800000>伤害类型 Damage Types</FONT></H4>
+<P>所有伤害分为四种类型：能量（激光、火焰、等离子）、爆炸（手雷、爆弹、导弹）、冲击（棍棒、子弹、坠落）与撕裂（剑、链锯武器、爪击）。武器或效果造成哪种类型的伤害，会在其说明中注明。伤害类型只适用于致命伤，用于确定造成致命伤时使用哪张致命伤效果表。</P>
+<P align=center><STRONG>若未注明攻击造成哪种类型的伤害，则视为冲击伤害。若未注明攻击命中哪个部位，则视为命中躯干。</STRONG></P>
+<H3><A name=s650></A><FONT color=#800000>致命伤 Critical Damage</FONT></H3>
+<P>角色所受伤害中超出其承伤值的部分，计为致命伤。发生这种情况时，立即查阅与命中部位（手臂、躯干等）及攻击类型（能量、爆炸、冲击或撕裂）相对应的表格。致命伤的总值决定了该部位伤势的严重程度。若角色幸存下来，致命伤仍会保留。若该角色再次受到伤害，致命伤会累加到已有的伤害之上，并用累计的伤害总值来确定新的致命伤效果。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%; MARGIN: 8pt 0pt" borderColor=#b08d7a cellSpacing=0 cellPadding=10 border=1>
+  <TR>
+    <TD bgColor=#f9f3ee>
+<P><EM><STRONG>示例</STRONG>：末底改被一名帮派分子的斧头狠狠砍中，受到 10 点伤害。末底改的承伤值只有 10，因此他可能要有麻烦了。下一轮，这个肮脏的帮派分子再次命中了他的头部，又造成了 3 点伤害（已扣除末底改的坚韧调整值与护甲值）。这 3 点伤害超出了末底改的承伤值，因此计为致命伤。游戏主持人查阅撕裂致命伤 - 头部表，看第三行，宣布结果：末底改失去一只眼睛，陷入眩晕，并承受 1d5 级虚弱。游戏主持人为虚弱掷骰，得到 3。幸运的是，末底改的坚韧调整值为 5，所以他在昏迷之前还能再承受两级虚弱。</EM></P>
+<P><EM>在末底改的下一回合，他花费一点命运点从眩晕中恢复，然后有气无力地发动攻击，并记得自己因虚弱而承受 -10 减值，结果没有命中。帮派分子感到对方已经穷途末路，于是挥斧猛砍，再次命中末底改，这次对其躯干造成 5 点伤害（已扣除坚韧调整值与护甲值）。末底改将这 5 点致命伤与已累积的 3 点相加，总计 8 点。游戏主持人查阅躯干部位的致命伤表，读出“8”的结果：“伴随着令人作呕的撕裂声，你胸前的皮肤剥落，露出一片血肉模糊的肌肉。你必须通过一次坚韧检定，否则死亡。若检定通过，你的坚韧永久降低 1d10，承受 1d10 级虚弱，并陷入失血状态。”可怜的末底改这下恐怕要完蛋了。</EM></P>
+    </TD>
+  </TR>
+</TABLE>
+<H4><A name=s651></A><FONT color=#800000>猝死式致命伤 Sudden Death Critical Hits</FONT></H4>
+<P>有时，玩家只想知道对手死了没有，并不太关心细节。在方便的时候（或情况需要时），游戏主持人可以不去逐一裁定致命伤的细节，以加快战斗节奏。在某些情况下，敌人已经身受重伤，只差补上最后一击。这时，可使用猝死规则：任何致命伤都会导致目标死亡，也就是说，目标一旦受到超出其承伤值的伤害就会死去。这条规则在处理无名帮派分子、邪教徒等次要敌人时尤为有用，但不应将其用于玩家角色或重要 NPC，他们理应得到更好的待遇。</P>
+<H4><A name=s652></A><FONT color=#800000>永久效果 Permanent Effects</FONT></H4>
+<P>有些致命伤效果是永久性的。若一名角色遭受了不止一种这类效果，那么也许是时候开始寻找仿生替代品了（见第 153 页<STRONG>第五章：武装</STRONG>），要么就让这个可怜的家伙退休，再创建一个新角色。每当角色遭受永久效果时，对其角色作出以下修改。</P>
+<H5 style="FONT-SIZE: 11pt"><A name=s653></A><FONT color=#800000>失去手 Lost Hand</FONT></H5>
+<P>在所有依赖双手的技能检定与属性检定中，你承受 -20 减值，且你不能挥舞双手武器。不过，可以将盾牌绑在受伤的手臂上。若失去的是你的主手，那么你用副手武器攻击时，近战技巧检定承受通常的 -20 减值。你每花费 100 XP，便可将这项减值降低 10。</P>
+<P>若你失去了双手，那么要么至少装上一只替代品，要么找人把你的牙齿磨尖。</P>
+<H5 style="FONT-SIZE: 11pt"><A name=s654></A><FONT color=#800000>失去手臂 Lost Arm</FONT></H5>
+<P>与失去手相同，但你无法将盾牌绑在手臂上，因为你已经没有这条手臂了。失去双臂同样糟糕，而且那些难以清洁的部位也就够不着了。还是那句话，要么考虑装上替代肢体，要么考虑重新创建一个新角色。</P>
+<H5 style="FONT-SIZE: 11pt"><A name=s655></A><FONT color=#800000>失明 Lost Eye or Blinded</FONT></H5>
+<P>失去一只眼睛会使你的远程技巧永久降低 10。此外，在所有依赖视觉的技能检定与属性检定中，你承受 -20 减值。若你不幸失去了双眼，你将获得无视觉特性（见第 329 页<STRONG>第十二章：异形、异端与敌对者</STRONG>）。当然，你仍可以继续为审判庭效力，毕竟看清真相并不需要眼睛。</P>
+<H5 style="FONT-SIZE: 11pt"><A name=s656></A><FONT color=#800000>失去脚 Lost Foot</FONT></H5>
+<P>你的所有移动距离永久减半（向上取整），并在依赖行动能力的技能检定与属性检定（例如闪避技能）中承受 -20 减值。失去双脚会让你难以行走。也许你的某位侍僧同伴会背着你走……</P>
+<H5 style="FONT-SIZE: 11pt"><A name=s657></A><FONT color=#800000>失去腿 Lost Leg</FONT></H5>
+<P>视为失去一只脚，但你不能使用闪避技能。失去双腿会让你作为帝皇仆从的价值只剩下原来的一半，这一点你的敌人可是心知肚明。</P>
+<H5 style="FONT-SIZE: 11pt"><A name=s658></A><FONT color=#800000>失聪 Deafened</FONT></H5>
+<P>你完全听不见，或者至少听力差到无法与他人交流。在你恢复或治好这项残疾之前，任何依赖听觉的技能检定或属性检定都会自动失败。除了难以与侍僧同伴交流之外，耳聋何时会在游戏中产生影响，由游戏主持人自由决定。</P>
+<H5 style="FONT-SIZE: 11pt"><A name=s659></A><FONT color=#800000>表 7-11：能量致命伤效果 - 头部 Energy Critical Effects - Head</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>擦过头部的一击扰乱了目标的感官，使其在 1 轮内所有检定（坚韧检定除外）承受 -10 减值。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>能量冲击令目标眼花缭乱，使其目盲 1 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>攻击烤焦了目标的耳朵，使其眩晕 1 轮，并承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>能量攻击烧光了目标头上的所有毛发，同时让他因伤痛而踉跄不稳。攻击造成 2 级虚弱，目标目盲 1d5 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>一道能量冲击笼罩了目标的头部，烧伤其面部和头发，令他像一头被捅的格洛克斯兽一样尖叫。除了失去头发之外，他目盲 1d10 轮，并承受 3 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>攻击烤焦了目标的脸，熔毁了他的五官，并损伤了他的眼睛。目标在接下来的 1d10 小时内目盲，其交际属性永久降低 1d10 点。目标还承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>在一幕骇人的景象中，目标头部的血肉被烧尽，露出底下烧焦的骨头与肌肉。目标永久目盲，并承受 1d10 级虚弱。此外，掷 1d10，结果即为目标新的交际值；若目标的交际原本就在 10 或以下，那其实也没人看得出区别。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>目标的头部在一场炽热的死亡盛宴中被摧毁。他没能活下来。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>攻击使目标的大脑过热爆炸，撕裂其头骨，燃烧的肉块飞溅向附近的人。目标就此不复存在。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外目标的整个身体燃起大火，没了脑袋的躯体朝随机方向跑出 2d10 米（使用第 196 页的散布示意图）。其途经的任何易燃物（包括角色）都必须进行敏捷检定，否则会着火（见“特殊伤害”）。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s660></A><FONT color=#800000>表 7-12：能量致命伤效果 - 手臂 Energy Critical Effects - Arm</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>手臂遭到冲击，变得又麻又刺痛。涉及该手臂的检定在 1 轮内承受 -30 减值。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>攻击重创手臂，噼啪作响的能量电流向下窜到手指，向上窜到肩膀。手臂在 1d5 轮内无法使用，角色承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>攻击烧伤了目标的手臂，使其眩晕 1 轮，并承受 2 级虚弱。手臂在 1d5 轮内无法使用。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>攻击的冲击令目标呕吐不止。他眩晕 1 轮，并承受 3 级虚弱。手臂在 1d10 轮内无法使用。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>手臂受到浅表烧伤，给目标带来不小的痛苦。目标的近战技巧与远程技巧在 1 轮内减半（向下取整），并承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>攻击使手臂被火焰包裹，烧焦了衣物与护甲，并让目标的手指暂时粘连在一起。目标的近战技巧与远程技巧在 1d10 轮内减半，承受 1d5 级虚弱，并且必须通过一次坚韧检定，否则永久失去这只手的功能。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>伴随着一声可怕的断裂声，攻击的高温煮沸了目标手臂的骨髓，使其碎裂。目标的手臂骨折，在治好之前，目标视为只有一条手臂。目标眩晕 1 轮，并承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>能量从肩部灼穿手臂，使其与身体分离。目标必须进行一次坚韧检定，否则眩晕 1 轮。此外，目标承受 1d10 级虚弱，并陷入失血状态。目标现在只剩一条手臂。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>火焰吞噬了目标的手臂，将血肉一直烧到骨头，化为焦炭。目标必须立即进行一次坚韧检定，否则因休克而死。若他幸存下来，则承受 1d10 级虚弱，并眩晕 1 轮。目标现在只剩一条手臂。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>攻击将手臂化作一团灰烬，目标瘫倒在地，紧抓着冒烟的断肢，当场因休克而死。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s661></A><FONT color=#800000>表 7-13：能量致命伤效果 - 躯干 Energy Critical Effects - Body</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>对目标躯干的一击使其肺里的空气一窒。目标在下一回合只能执行一个部分动作。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>冲击打得目标喘不过气来，使其承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>攻击烤焦了胸腹部的皮肉，造成 2 级虚弱，并使目标眩晕 1 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>能量在角色全身流窜，灼伤其身体，造成 1d10 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>狂暴的攻击迫使目标倒地，他徒劳地捂着脸，痛苦哀号。目标被击倒在地，并且必须进行一次敏捷检定，否则会着火（见“特殊伤害”）。目标承受 1d5 级虚弱，必须执行站立动作才能重新站起。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>目标被攻击的全部力量击中，踉跄倒地，伤口中冒出缕缕青烟。目标被击倒在地，眩晕 1d10 轮，并承受 1d5 级虚弱。此外，他必须进行一次敏捷检定，否则会着火（见第 210 页的“特殊伤害”）。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>能量攻击的强大威力烤熟了目标的内脏，以高热灼烧其心肺。目标眩晕 2d10 轮，坚韧减半（向下取整）。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>攻击席卷目标全身，他的皮肤变黑剥落，体内的脂肪从衣物和护甲中渗出。目标眩晕 2d10 轮，攻击使其力量、坚韧和敏捷减半。大面积的伤疤使目标的交际属性永久减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>目标被火焰完全包裹，皮肤熔化，双眼像过热的鸡蛋一样爆开。他倒在地上，成了一具焦黑的尸体。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外，若目标携带任何弹药，有 50% 的几率发生爆炸。除非成功通过闪避检定，否则 1d5 米内的所有生物受到 1d10+5 点爆炸伤害。若目标携带任何手雷或导弹，它们会在伤害结算一轮后于目标尸体所在处引爆，产生正常效果。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s662></A><FONT color=#800000>表 7-14：能量致命伤效果 - 腿部 Energy Critical Effects - Leg</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>腿部挨了一击，目标疼得直喘粗气。目标获得 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>擦过腿部的一击让目标的速度慢了一点。目标的所有移动距离在 1 轮内减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>冲击打断了目标的腿，使其眩晕 1 轮，所有移动距离在 1d5 轮内减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>腿部遭到结实的一击，剧痛如电流般流遍目标全身。目标承受 1d5 级虚弱，所有移动距离在 1d5 轮内减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>目标的腿部遭受可怕的烧伤，衣物和护甲与血肉骨骼熔在了一起。目标承受 1 级虚弱，并在 2d10 轮内以半速移动。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>攻击烧伤了目标的脚，血肉焦黑，散发出一股恶臭。目标必须通过一次坚韧检定，否则失去这只脚。若检定成功，在接受治疗之前，目标的移动距离减半。此外，目标承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>能量攻击把腿烤成了一团焦黑的烂肉。腿部骨折，在治好之前，目标视为失去了这条腿。目标必须进行一次坚韧检定，否则眩晕 1 轮。此外，目标获得 1d5 级虚弱。目标现在只剩一条腿。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>能量灼穿骨头，使腿被截断。目标必须进行一次坚韧检定，否则眩晕 1 轮。此外，目标获得 1d10 级虚弱，并陷入失血状态。目标现在只剩一条腿。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>攻击的力量将这条腿化作一团滋滋作响的焦筋烂肉。目标必须进行一次坚韧检定，否则因休克而死。这条腿彻底没了。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>在可怖力量的作用下，腿部自燃起来，火焰将目标完全吞噬。目标在数秒内痛苦地死去。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s663></A><FONT color=#800000>表 7-15：冲击致命伤效果 - 头部 Impact Critical Effects - Head</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>冲击让目标的脑袋里嗡嗡作响。目标必须进行一次坚韧检定，否则承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>攻击打得目标眼冒金星。目标承受 1 级虚弱，近战技巧与远程技巧检定在 1 轮内承受 -10 减值。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>目标的鼻子血流如注，使其目盲 1 轮，并造成 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>震荡性的一击打得目标摇摇晃晃，造成 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>这一击的力量使目标痛得踉跄倒退。目标眩晕 1 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>攻击打得目标的头猛然后仰，他摇摇晃晃，竭力忍受着令人麻木的剧痛。目标眩晕 1d5 轮，并承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>攻击猛砸在目标头上，打裂了他的头骨，并在头皮上撕开一道长长的口子。目标眩晕 1d10 轮，所有移动距离在 1d10 小时内减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>攻击将目标的大脑打成了浆糊，鲜血从他的鼻子、嘴巴、耳朵和眼睛里涌出。他没能熬过这一劫。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>目标的头像熟过头的水果一样爆开，血液、骨头和脑浆向四面八方飞溅。目标 4 米内的任何人都必须进行一次敏捷检定，否则由于血肉溅进眼睛或糊在面罩上，其下一回合的近战技巧与远程技巧承受 -10 减值。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外攻击威力之大，贯穿了目标，可能会击中附近的另一个目标。若这次命中来自近战武器，攻击者可以立即用同一件武器对任何无需移动即可触及的目标再发动一次攻击。若这次命中来自远程武器，攻击者可以立即用同一件武器对任何站在原目标正后方、且仍在武器射程内的目标再发动一次攻击。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s664></A><FONT color=#800000>表 7-16：冲击致命伤效果 - 手臂 Impact Critical Effects - Arm</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>攻击使目标的手臂发麻，让他丢下了那只手持握的所有物品。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>这一击留下了一大片淤青。目标承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>冲击带来钻心的疼痛，目标承受 1 级虚弱，并丢下那只手中持握的一切。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>冲击使目标痛得踉跄不稳。目标眩晕 1 轮。该肢体在 1d5 轮内无法使用，目标承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>攻击重创手臂，肌肉和骨骼都受到猛烈冲击。目标的近战技巧与远程技巧在 1d10 轮内减半（向下取整）。此外，目标承受 1 级虚弱，并且必须进行一次敏捷检定，否则丢下那只手中持握的一切。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>攻击将目标的手砸得稀烂，压碎、折断了 1d5 根手指（就此致命伤而言，拇指也算一根手指）。目标承受 1 级虚弱，并且必须立即进行一次坚韧检定，否则这只手失去功能。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>伴随着一声响亮的断裂声，臂骨碎裂，手臂软绵绵地垂在目标身侧，鲜血滴落在地。手臂骨折，在治好之前，目标视为只有一条手臂，并承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>攻击的力量将手臂从肩膀下方齐齐砍断，血肉洒落一地。目标必须立即进行一次坚韧检定，否则因休克而死。若他通过检定，仍会眩晕 1d10 轮，承受 1d5 级虚弱，并陷入失血状态。他现在只剩一条手臂。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>在一阵血肉横飞之中，目标的手臂被从身体上扯了下来。他语无伦次地尖叫着，痛苦地扭动了几秒钟，然后倒地死去。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外，手臂在被扯下的同时被攻击的力量砸得粉碎，骨头、衣物和护甲的碎片如弹片般四处飞溅。目标 2 米内的任何人受到 1d10-8 点冲击伤害。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s665></A><FONT color=#800000>表 7-17：冲击致命伤效果 - 躯干 Impact Critical Effects - Body</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>对目标躯干的一击使其肺里的空气一窒。目标在下一回合只能执行一个部分动作。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>冲击打得目标喘不过气来，造成 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>攻击打断了一根肋骨，造成 2 级虚弱。目标还会眩晕 1 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>这一击重创目标，打碎了他的肋骨。目标承受 1d5 级虚弱，并眩晕 1 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>胸口结结实实挨了一击，目标喘不过气，一时痛得弯下腰去，抱着身体痛苦地哭号。目标承受 1d5 级虚弱，并眩晕 2 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>攻击将目标打得四仰八叉地摔在地上。目标朝远离攻击者的方向飞出 1d5 米并倒地（若目标撞上墙壁或其他坚固物体，则在该处停下）。目标承受 1d5 级虚弱，并眩晕 2 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>随着清晰可闻的断裂声，目标断了 1d5 根肋骨。目标可以选择躺下静止不动，等待治疗（一次成功的医疗检定可以接好肋骨），也可以继续行动，但每轮都有 20% 的几率被参差的断肋刺穿要害器官，当场死亡。目标承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>攻击的力量震破了目标的数个器官，并将他击倒在地，痛苦地大口喘气。目标陷入失血状态，并承受 1d10 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>目标被攻击的力量打得猛然后仰，头向后一甩，喷出一股鲜血，随即瘫倒在地死去。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外目标被抛向远离攻击来源的方向 1d10 米。目标路径上的任何人都必须通过一次敏捷检定，否则被击倒。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s666></A><FONT color=#800000>表 7-18：冲击致命伤效果 - 腿部 Impact Critical Effects - Leg</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>腿部挨了轻轻一击，目标疼得直喘粗气。目标承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>擦过腿部的一击拖慢了目标的速度。目标的所有移动距离在 1 轮内减半，并承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>这一击打断了目标的腿，使其眩晕 1 轮，所有移动距离在 1d5 轮内减半。目标承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>腿部遭到结实的一击，剧痛如闪电般流遍目标全身。目标承受 1d5 级虚弱，所有移动距离在 1d5 轮内减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>强力的冲击使目标的骨头出现细微骨折，带来剧烈的痛苦。目标的敏捷在 1d10 轮内降低 20，并承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>目标脚上的几块小骨头像树枝一样咔嚓断裂。目标必须立即进行一次坚韧检定，否则这只脚永久失去功能。若检定成功，在接受治疗之前，所有移动距离减半。目标承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>伴随着一声令人作呕的碎裂声，腿被打断，目标被击倒在地，痛苦地呜咽。目标断了一条腿，倒在地上，在治好之前，他视为只有一条腿。目标承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>攻击的力量将小腿连同一股血流一起扯掉。目标必须立即进行一次坚韧检定，否则因休克而死。若检定成功，目标眩晕 1d10 轮，承受 1d5 级虚弱，并陷入失血状态。他现在只剩一条腿。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>这一击撕开了腿上的血肉，鲜血向四面八方喷射。目标徒劳地试图止住这突如其来的生命之泉，却仍倒在地上，死在一摊不断蔓延的血泊之中。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外目标死得如此痛苦，在本轮剩余时间内，他凄厉的惨叫声淹没了 2d10 米内的所有交谈声。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s667></A><FONT color=#800000>表 7-19：爆炸致命伤效果 - 头部 Explosive Critical Effects - Head</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>爆炸让目标晕头转向。他在下一回合只能执行一个部分动作，并承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>闪光与巨响使目标目盲、耳聋 1 轮。目标承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>爆炸在目标脸上留下无数细小的割伤，使其血肉模糊。目标承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>爆炸的冲击将目标掀翻在地，使其眩晕 1 轮。目标承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>爆炸剥掉了目标脸上的皮肉，其冲击力震破了他的耳膜。目标眩晕 1d10 轮，永久耳聋。目标承受 1d5 级虚弱，并在 1d5 小时内只能执行部分动作。最后，由于留下了可怖的伤疤，目标的交际降低 1d10。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>在攻击的力量之下，目标的头部爆裂开来，只剩一具无头尸体，脖颈处在接下来的几分钟里不断喷涌着鲜血。不用说，这会立即致命。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>头部和躯干都被炸得血肉模糊，目标当场死亡。此外，若目标携带任何弹药，弹药会发生爆炸，对 1d5 米内的任何生物造成 1d10+5 点能量伤害。若目标携带手雷或导弹，它们也会在目标身上爆炸。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>在一连串令人不适的爆炸中，目标的头部和躯干四分五裂，在地上留下一摊血肉。在这场战斗剩余的时间里，任何经过此处的人都必须进行一次敏捷检定，否则摔倒在地。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>目标的任何形体都不复存在了，彻底化作一团猩红的血雾。死得不能再透了，除非……</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外由于目标的死状惨烈得难以言喻，目标所站位置两米内的目标同伴都必须立即进行一次意志检定，否则下一回合要用来逃离攻击者。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s668></A><FONT color=#800000>表 7-20：爆炸致命伤效果 - 手臂 Explosive Critical Effects - Arm</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>攻击将肢体向后掀去，猛地将其扯离身体，疼痛难忍，造成 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>攻击使肢体骨折。目标丢下手中所持的一切，并承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>爆炸炸掉了目标手上的 1d5 根手指。目标承受 3 级虚弱，手中所持之物被摧毁。若所持之物是爆炸物，它会随之引爆。一片狼藉。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>爆炸令目标痛苦地嚎叫。他承受 1d5 级虚弱，眩晕 1 轮，在接受治疗之前该肢体无法使用。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>爆炸的碎片扎进目标的手，撕去血肉与肌肉。他必须立即进行一次坚韧检定，否则失去这只手。即便检定成功，在接受治疗之前，这只手也无法使用。目标承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>爆炸性的攻击震碎了骨头，撕烂了血肉，目标的手臂变得血肉模糊，造成 1d5 级虚弱。目标的手臂骨折，在治好之前，目标视为只有一条手臂。此外，由于伤口极其可怕，他现在陷入失血状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>在一阵血肉织就的骤雨中，手臂被炸得粉碎。目标必须立即进行一次坚韧检定，否则因休克而死。若检定成功，目标眩晕 1d10 轮，承受 1d10 级虚弱，并陷入失血状态。他现在只剩一条手臂。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>手臂在爆炸的力量下分崩离析，连带着肩膀和胸口的一大块也没了。目标尖叫着倒在地上，死在自己的血泊与内脏之中。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>随着一声巨响，手臂被从目标身上炸飞，目标在一阵血雨中当场死亡。此外，若目标手中持有带能源的武器（例如力场剑或链锯剑），该武器会发生爆炸，对两米内的任何人造成 1d10+5 点伤害。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外若目标携带任何弹药，弹药会发生爆炸，对 1d10 米内的任何人造成 1d10+5 点伤害（这是在上述动力武器爆炸所造成的伤害之外额外造成的伤害）。若目标携带手雷或导弹，它们也会在目标身上引爆。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s669></A><FONT color=#800000>表 7-21：爆炸致命伤效果 - 躯干 Explosive Critical Effects - Body</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>目标被向后炸飞 1d5 米，每飞出一米承受 1 级虚弱。落地时处于倒地状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>目标被向后炸飞 1d10 米，每飞出一米承受 1 级虚弱。若他撞上坚固物体，则额外承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>爆炸摧毁了保护躯干的护甲。若目标没有穿戴护甲，目标会像上一条一样被向后炸飞 1d10 米，但每飞出一米承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>爆炸将目标掀翻在地。他承受 1d5 级虚弱，眩晕 1 轮，并且必须花费一个完整动作才能重新站起。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>爆炸的冲击波将目标击倒在地，震伤了他的内脏。目标倒地，眩晕 1 轮，并承受 1d10 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>攻击的力量从目标身上撕下一块块血肉，留下渗血不止的大伤口。目标眩晕 1 轮，承受 1d10 级虚弱，并陷入失血状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>攻击的爆炸力撕裂了目标的血肉，扰乱了他的神经系统，并将他击倒在地。目标倒地，眩晕 1d10 轮，并承受 1d10 级虚弱。此外，他陷入失血状态，并且由于他试图重新控制自己的身体，在接下来的 1d10 小时内只能执行部分动作。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>目标的胸膛向外炸开，半熟的内脏如河流般倾泻到地上，他当场死亡。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>攻击将目标撕成一块块血淋淋的肉块，他身体的碎片向四面八方飞去。此外，若目标携带任何弹药，弹药会发生爆炸，对 1d10 米内的任何人造成 1d10+5 点伤害。若目标携带手雷或导弹，它们也会在目标身上引爆。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外目标 1d10 米内的任何人都被淋得满身血污，并且必须进行一次敏捷检定，否则由于鲜血糊住了视线，其近战技巧与远程技巧检定在 1 轮内承受 -10 减值。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s670></A><FONT color=#800000>表 7-22：爆炸致命伤效果 - 腿部 Explosive Critical Effects - Leg</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>擦身而过的爆炸将角色向后推开一米。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>爆炸的力量将目标掀了个脚底朝天。他倒地，并承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>冲击波震裂了目标的腿骨，使其眩晕 1 轮，所有移动力在 1d5 轮内减半。目标承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>爆炸将目标炸得在空中打转。目标朝远离爆炸的方向飞出 1d5 米，每飞出一米承受 1 级虚弱。目标需要花费一个完整动作才能重新站起，所有移动距离在 1d10 轮内减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>爆炸的力量炸掉了目标的半只脚，碎片散落一大片。目标必须立即进行一次坚韧检定，否则永久失去这只脚的功能，并承受 1d5 级虚弱。若检定成功，目标承受 1d5 级虚弱，在接受治疗之前移动距离减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>爆炸的冲击力震碎了目标的腿骨，撕裂了他的血肉，造成 1d10 级虚弱。腿部骨折，在治好之前，目标视为只有一条腿。此外，由于伤口极其可怕，他现在陷入失血状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>爆炸将目标的腿炸成一块冒烟的肉块。目标必须立即进行一次坚韧检定，否则因休克而死。即便检定成功，目标仍会眩晕 1d10 轮，承受 1d10 级虚弱，并陷入失血状态。他现在只剩一条腿。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>爆炸在一阵血肉喷泉中将腿从身体上扯下，他重重摔倒在地，参差的断肢处血流如注：当场毙命。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>腿在一阵血雨中爆开，目标当场死亡，细小的骨头、衣物和护甲碎片向四面八方飞射。目标两米内的任何人受到 1d10+2 点冲击伤害。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外若目标携带任何弹药，弹药会发生爆炸，对 1d10 米内的任何人造成 1d10+5 点伤害。若目标携带手雷或导弹，它们也会在目标身上引爆。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s671></A><FONT color=#800000>表 7-23：撕裂致命伤效果 - 头部 Rending Critical Effects - Head</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>攻击撕下了目标脸上的皮，造成 1 级虚弱。若目标戴着头盔，则没有效果。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>攻击划开了目标的头皮，伤口立即血流不止。由于鲜血流进眼睛，目标在接下来的 1d10 回合内近战技巧与远程技巧均承受 -10 减值。目标承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>攻击将目标的头盔从头上扯了下来。若目标没有戴头盔，则改为失去一只耳朵，并承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>攻击剜出了目标的一只眼睛，造成 1d5 级虚弱，并使目标眩晕 1 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>攻击剖开了目标的脸，使其眩晕 1d5 轮，并造成 1d5 级虚弱。若目标戴着头盔，头盔脱落。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>这一击猛烈地划过目标的脸，带走了一个重要的五官部位。掷 1d10 确定目标失去了什么。1-3：眼睛（见第 201 页的“永久效果”）；4-7：鼻子（交际永久减半）；8-10：耳朵（交际永久降低 1d10；你总可以用头发遮住伤口）。此外，目标现在陷入失血状态，并承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>在一阵皮肉与牙齿的飞溅中，攻击削掉了目标大半张脸。他永久目盲，交际永久降为 1d10，而且现在说话口齿不清。此外，目标陷入失血状态，并承受 1d10 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>这一击砍进目标的头侧，令他的眼珠迸出，脑浆像泼洒的果冻一样顺着脸颊淌下。他在倒地之前就已经死了。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>随着一声好似湿海绵被撕成两半的声音，目标的头颅脱离身体，飞过半空，带着湿漉漉的闷响，在 2d10 米外无害地着陆。目标当场毙命。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外目标的脖颈喷出一股血柱，淋得附近所有人浑身是血，迫使他们进行一次敏捷检定。检定失败者由于血肉糊住了眼睛或面罩，其近战技巧与远程技巧检定在 1 轮内承受 -10 减值。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s672></A><FONT color=#800000>表 7-24：撕裂致命伤效果 - 手臂 Rending Critical Effects - Arm</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>劈砍攻击打落了这只手臂持握的一切。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>深深的割伤使目标丢下所持握之物，并造成 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>撕扯般的攻击令目标痛得尖叫。他承受 2 级虚弱，并丢下那只手中持握的一切。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>攻击剥下了肢体上的皮肤，空中满是鲜血与他的尖叫声。目标痛得倒地，并承受 2 级虚弱。该肢体在 1d10 轮内无法使用。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>目标的手臂上被划开一道血淋淋、看着就疼的深沟。目标承受 1d5 级虚弱，痛得吐了一地。他丢下所持握之物，在接受治疗之前无法使用该肢体。目标还陷入失血状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>这一击砍进目标的手，绞烂了血肉与肌肉，顺带从手掌上解放了 1d5 根手指（若掷出 5，则表示拇指也被削掉了）。目标承受 3 级虚弱，并且必须立即进行一次坚韧检定，否则这只手失去功能。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>攻击轻而易举地撕开了皮肤、肌肉、骨骼与筋腱，目标的手臂变得血肉模糊、软软垂下，造成 1d5 级虚弱。手臂骨折，在治好之前，目标视为只有一条手臂。此外，多处血管被切断，目标现在陷入失血状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>伴随着一连串异样而湿漉漉的撕裂声，手臂脱离身体飞了出去，在身后拖出一道猩红的血弧。目标必须立即进行一次坚韧检定，否则因休克而死。若他通过检定，则眩晕 1d10 回合，并陷入失血状态。他还承受 1d10 级虚弱，现在只剩一条手臂。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>攻击干净利落地切穿手臂，砍进躯干，地上满是血污，目标当场死亡。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上。然而，在手臂落地时，它的手指不受控制地痉挛，不停扣动所持武器的扳机。若目标持有远程武器，2d10 米内随机确定的一个目标有 5% 的几率被这些子弹击中，此时照常结算目标武器的一次命中。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s673></A><FONT color=#800000>表 7-25：撕裂致命伤效果 - 躯干 Rending Critical Effects - Body</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>若目标此部位没有穿戴护甲，他会因一道疼痛的撕裂伤承受 1 级虚弱。若穿戴了护甲，则没有效果。好险！</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>攻击损坏了目标的护甲，使其护甲值降低 1 点。此外，目标承受 1 级虚弱。若目标没有护甲，还会眩晕 1 轮。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>攻击从目标躯干上撕下一大块皮，令他疼得直喘粗气。目标眩晕 1 轮，并承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>鲜血从深深的伤口中奔涌而出，地面被血污浸得湿滑。所有试图穿过这片血泊的角色都必须通过一次敏捷检定，否则倒地。目标承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>这一击在目标躯干上划开一道长长的伤口，使他痛得弯下腰去。目标承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>这记猛击从目标身上削下一大块肉，并将他击倒在地，他捂着渗血的伤口痛苦地尖叫。目标倒地，并承受 1d10 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>攻击剖开了目标的腹部，造成大量失血，部分内脏暴露在外。目标可以选择用一只手臂捂住肚肠（直至医护人员通过一次成功的医疗检定将其包扎固定），也可以不管不顾继续战斗，但每回合都有 20% 的几率腹部裂开，肠子洒落一地，额外造成 2d10 点伤害。无论哪种情况，目标都承受 1d5 级虚弱，并陷入失血状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>伴随着令人作呕的撕裂声，目标胸前的皮肤剥落，露出一片血肉模糊的肌肉。目标必须进行一次坚韧检定，否则死亡。若检定通过，他的坚韧永久降低 1d10，承受 1d10 级虚弱，并陷入失血状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>这记重击将目标从喉咙劈到胯部，内脏暴露在外，洒落在他面前的地上。目标这下死得透透的了。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外该区域和目标都浸满了血污。在这场战斗剩余的时间里，任何在目标尸体四米内移动的人都必须进行一次敏捷检定，否则摔倒在地。</TD>
+  </TR>
+</TABLE>
+<H5 style="FONT-SIZE: 11pt"><A name=s674></A><FONT color=#800000>表 7-26：撕裂致命伤效果 - 腿部 Rending Critical Effects - Leg</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="9.3%"><COL width="90.7%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>致命伤</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>效果</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>1</TD>
+    <TD align=center>攻击将肢体向后掀去，猛地将其扯离身体，疼痛难忍。目标承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>2</TD>
+    <TD align=center>目标的膝盖骨裂开。他必须进行一次敏捷检定，否则倒地。无论如何，他都承受 1 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>3</TD>
+    <TD align=center>攻击从腿上撕下一长条肉，鲜血从伤口中喷涌而出。目标承受 1 级虚弱，并陷入失血状态。</TD>
+  </TR>
+  <TR>
+    <TD align=center>4</TD>
+    <TD align=center>攻击将目标的膝盖骨从腿上扯了下来，使他的腿一软，瘫倒在地。在接受治疗之前，目标以半速移动。此外，他承受 2 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>5</TD>
+    <TD align=center>在一阵血雾中，目标的腿被剖开，露出骨头、筋腱和肌肉。目标承受 1d5 级虚弱，移动距离在 1d10 小时内减半。</TD>
+  </TR>
+  <TR>
+    <TD align=center>6</TD>
+    <TD align=center>这一击削掉了目标脚尖几厘米。目标必须立即进行一次坚韧检定，否则这只脚永久失去功能。若检定成功，在接受治疗之前移动距离减半。无论哪种情况，目标都承受 1d5 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>7</TD>
+    <TD align=center>这一击的力量深深砍进腿里，刮擦着骨头，扯断了韧带。腿部骨折，在治好之前，目标视为只有一条腿。此外，伤残程度严重，目标现在陷入失血状态。他还承受 1d10 级虚弱。</TD>
+  </TR>
+  <TR>
+    <TD align=center>8</TD>
+    <TD align=center>一记血淋淋的劈砍将目标的腿齐齐砍断，生命之液喷洒一地。目标必须立即进行一次坚韧检定，否则因休克而死。若检定成功，目标眩晕 1d10 轮，承受 1d10 级虚弱，并陷入失血状态。他现在只剩一条腿。</TD>
+  </TR>
+  <TR>
+    <TD align=center>9</TD>
+    <TD align=center>随着一声剁肉般的闷响，腿从髋部脱落。目标痛苦地嚎叫着栽倒在地，片刻之后死去。</TD>
+  </TR>
+  <TR>
+    <TD align=center>10+</TD>
+    <TD align=center>同上，此外血流如潮，在这场战斗剩余的时间里，本回合在目标六米内执行奔跑或冲锋动作的任何人，都必须进行一次敏捷检定，否则摔倒在地。</TD>
+  </TR>
+</TABLE>
+<H3><A name=s675></A><FONT color=#800000>特殊伤害 Special Damage</FONT></H3>
+<P>在《黑暗异端》的宇宙中，战争之怖并非唯一的死法。侍僧可能会发现自己着了火、窒息而亡、从高处坠落，或者最糟糕的是，暴露在冰冷的太空真空之中。这些统称为特殊伤害，将在本节中介绍。</P>
+<H4><A name=s676></A><FONT color=#800000>火焰 Fire</FONT></H4>
+<P>暴露在火焰中的角色每轮都会受到伤害。若你连续两轮或更多轮暴露在同一火源中（或被第 128 页<STRONG>第五章：武装</STRONG>中所述的火焰武器命中），你每轮都必须进行一次敏捷检定，否则着火。一旦你烧了起来，在火焰被扑灭之前，你每轮失去 1d10 点承伤（不因护甲而减少），并承受 1 级虚弱。就致命伤而言，所有火焰伤害都视为能量伤害，并作用于躯干。着火时，角色必须进行一次意志检定才能正常行动，否则只能尖叫着四处乱跑（视为一个完整动作）。</P>
+<P>角色一旦着火，可以花费一个完整动作并进行一次艰巨难度（-20）的敏捷检定来尝试扑灭身上的火，即停下、卧倒、翻滚。游戏主持人可以根据盟友帮忙扑打火焰、跳入水中或松散的沙土、大风等因素，降低或提高这项检定的难度。</P>
+<H4><A name=s677></A><FONT color=#800000>坠落 Falling</FONT></H4>
+<P>角色可能会因为各种各样的原因从高处坠落，不过结果通常都一样。要计算坠落伤害，先确定坠落的距离，再查阅<STRONG>表 7-27：坠落伤害</STRONG>，计算角色所受的伤害。在第 194 页的<STRONG>表 7-7：命中部位</STRONG>上掷骰，确定其身体的哪个部位先着地。护甲无法抵挡坠落伤害。就致命伤而言，坠落伤害视为冲击伤害。</P>
+<H5 style="FONT-SIZE: 11pt"><A name=s678></A><FONT color=#800000>表 7-27：坠落伤害 Falling Damage</FONT></H5>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%" borderColor=#999999 cellSpacing=0 cellPadding=4 border=1>
+  <COL width="41.6%"><COL width="58.4%">
+  <TR>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>坠落高度</FONT></STRONG></TD>
+    <TD align=center bgColor=#262626><STRONG><FONT color=#FFFFFF>伤害</FONT></STRONG></TD>
+  </TR>
+  <TR>
+    <TD align=center>3 米</TD>
+    <TD align=center>1d10+3</TD>
+  </TR>
+  <TR>
+    <TD align=center>6 米</TD>
+    <TD align=center>1d10+5</TD>
+  </TR>
+  <TR>
+    <TD align=center>9 米</TD>
+    <TD align=center>1d10+7</TD>
+  </TR>
+  <TR>
+    <TD align=center>12 米</TD>
+    <TD align=center>1d10+9</TD>
+  </TR>
+  <TR>
+    <TD align=center>15 米</TD>
+    <TD align=center>1d10+11</TD>
+  </TR>
+  <TR>
+    <TD align=center>18 米</TD>
+    <TD align=center>1d10+13</TD>
+  </TR>
+  <TR>
+    <TD align=center>21 米</TD>
+    <TD align=center>1d10+15</TD>
+  </TR>
+  <TR>
+    <TD align=center>24 米</TD>
+    <TD align=center>1d10+17</TD>
+  </TR>
+  <TR>
+    <TD align=center>25+ 米</TD>
+    <TD align=center>1d10+20</TD>
+  </TR>
+</TABLE>
+<H4><A name=s679></A><FONT color=#800000>窒息 Suffocation</FONT></H4>
+<P>窒息的方式有很多。溺水最为常见，但吸入烟雾和某些气体也会导致窒息。窒息的速度取决于你的活动强度。若你主动设法节省氧气，你可以屏住呼吸，时长等同于你坚韧调整值的分钟数。每分钟进行一次坚韧检定，检定失败则承受 1 级虚弱。若在这段时间结束时你仍未获得新鲜的氧气来源，无论你的虚弱等级如何，你都会立即昏迷并开始走向死亡。从此刻起，每轮结束时你受到 1d10 点伤害，直至承伤降至 0 时死亡。护甲或坚韧调整值不会减少这一伤害。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%; MARGIN: 8pt 0pt" borderColor=#b08d7a cellSpacing=0 cellPadding=10 border=1>
+  <TR>
+    <TD bgColor=#f9f3ee>
+<P><EM><STRONG>示例</STRONG>：法务官肖恩梅克（Shawnmaker）的坚韧调整值为 3，他被困在一条没有空气的走廊里。他知道盟友们就在附近，带着一台激光切割器，于是决定坐下来节省呼吸。肖恩梅克可以屏住呼吸三分钟，因此他的朋友们正好有足够的时间切开走廊的墙壁。屏住呼吸的第一分钟过后，肖恩梅克承受一级虚弱。第二分钟过后，他又承受一级虚弱。最后，第三分钟过后，肖恩梅克再承受一级虚弱。若第四分钟救援仍未到来，肖恩梅克将再承受一级虚弱，陷入昏迷，并开始窒息。</EM></P>
+    </TD>
+  </TR>
+</TABLE>
+<P>若你正在进行剧烈活动（战斗、游泳等），你可以屏住呼吸，时长等同于你坚韧调整值两倍的轮数。此后，每轮结束时你失去 1 点承伤，并获得一级虚弱。若你因虚弱而昏迷，则每轮结束时受到 1d10 点伤害，直至死亡。护甲或坚韧调整值不会减少这一伤害。</P>
+<TABLE style="FONT-SIZE: 11pt; BORDER-COLLAPSE: collapse; WIDTH: 100%; MARGIN: 8pt 0pt" borderColor=#b08d7a cellSpacing=0 cellPadding=10 border=1>
+  <TR>
+    <TD bgColor=#f9f3ee>
+<P><EM><STRONG>示例</STRONG>：肖恩梅克的坚韧调整值为 3，承伤为 9。他可以在巢都污水池浑浊的水下屏住呼吸六轮，之后开始承受虚弱并失去承伤。再过四轮，他陷入昏迷，并开始每轮受到 1d10 点伤害。</EM></P>
+    </TD>
+  </TR>
+</TABLE>
+<H4><A name=s680></A><FONT color=#800000>真空 Vacuum</FONT></H4>
+<P>暴露在真空中没有任何好处。这种不幸的事件可能以两种方式发生：角色可能突然被抛入一个没有空气、没有气压的环境（例如被抛出气闸），也可能是缓慢地受到影响（例如被困在一艘大气正被排入太空的星舰上）。</P>
+<P>若突然暴露在真空中，你可以安然无恙地存活等同于你坚韧调整值的轮数。除非你有氧气来源，否则你也会开始承受窒息的影响。此后每轮结束时，你因减压而受到 1d10+3 点爆炸伤害。若你身处太空的真空环境里，每轮结束时进行一次坚韧检定，检定失败则因极寒受到 1d10 点能量伤害。在这两种情况下，所穿戴的任何护甲都不会减少所受伤害。</P>
+<P>若你死在太空中，你的尸体需要五轮才会冻结。如果尸体在冻结状态下受到任何伤害，便会碎裂成成千上万块血红色的冰碴。几乎没有什么能让你从这样的命运中回来，除非与恶魔签订契约。</P>
+<P>若你被困在大气逐渐恶化的环境中，你可以安然无恙地存活等同于你坚韧调整值两倍的轮数。此后，你将开始窒息，同时也开始感受到减压的影响。从此刻起，每轮结束时你必须进行一次坚韧检定，且减值每轮累加 -10。检定成功表示你受到 1d5 点爆炸伤害，但除此之外不受影响；检定失败则表示你受到 1d10 点爆炸伤害。在这两种情况下，护甲都不会减少所受伤害。</P>
+</body>
+</html>
